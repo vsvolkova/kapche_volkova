@@ -1,0 +1,15 @@
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\bin\Debug\kapche_volkova.exe.config
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\bin\Debug\kapche_volkova.exe
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\bin\Debug\kapche_volkova.pdb
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.csproj.AssemblyReference.cache
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\MainWindow.g.cs
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\App.g.cs
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova_MarkupCompile.cache
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova_MarkupCompile.lref
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\MainWindow.baml
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.g.resources
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.Properties.Resources.resources
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.csproj.GenerateResource.cache
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.csproj.CoreCompileInputs.cache
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.exe
+C:\Users\Вика\Desktop\kapche_volkova\kapche_volkova\obj\Debug\kapche_volkova.pdb
